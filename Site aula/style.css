@@ -201,3 +201,35 @@ footer {
     width: 300px;
     border-radius: 15px;
 }
+.comentarios {
+    margin-top: 50px;
+}
+
+.comentarios input,
+.comentarios textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: none;
+}
+
+.comentarios button {
+    background: #e0a500;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.comentario {
+    background: #2d2d2d;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+body.claro {
+    background: #f4f4f4;
+    color: #111;
+}

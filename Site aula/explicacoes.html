@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <title>Explicações — Melhores Pratos</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer>  </script>
 </head>
 
 <body>
@@ -14,21 +15,33 @@
     <a href="Tier-list.html" class="nav-link">Tier List</a>
     <a href="Mencoes-honrrosas.html" class="nav-link">Menções Honrosas</a>
 </nav>
-
+<button id="tema">🌙</button>
 </header>
 
 <main class="content">
-    <h1 class="page-title">❓ Explicações da Tier List</h1>
+    <h1 class="page-title"> Explicações da Tier List</h1>
 
     <div class="explicacao">
-        <p>🥉 Em terceiro lugar, o emblemático prato de bateria — presente em praticamente todas as músicas que possuem “tututss”.</p>
+        <p> Em terceiro lugar, o emblemático prato de bateria — presente em praticamente todas as músicas que possuem “tututss”.</p>
 
-        <p>🥈 Em segundo lugar, o queijo prato — afinal, somos brasileiros e queijo é um patrimônio nacional.</p>
+        <p> Em segundo lugar, o queijo prato — afinal, somos brasileiros e queijo é um patrimônio nacional.</p>
 
-        <p>🥇 O primeiríssimo lugar, com mérito absoluto, vai para o prato clássico de alumínio da vó: resistente, útil e carregado de história familiar.</p>
+        <p> O primeiríssimo lugar, com mérito absoluto, vai para o prato clássico de alumínio da vó: resistente, útil e carregado de história familiar.</p>
 
         <img src="https://pbs.twimg.com/profile_images/1917258935746138112/Q8YVAjkL_400x400.jpg" alt="Prato de alumínio da vó">
     </div>
+<section class="comentarios">
+    <h2> Comentários</h2>
+
+    <form id="formComentario">
+        <input type="text" id="nome" placeholder="Seu nome" required>
+        <textarea id="mensagem" placeholder="Seu comentário" required></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+
+    <div id="listaComentarios"></div>
+</section>
+
 </main>
 
 <footer>© 2025 — Ranking Supremo dos Pratos</footer>
